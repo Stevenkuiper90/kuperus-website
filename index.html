@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Autospuitbedrijf Kuperus Heerenveen | Spuitwerk, schadeherstel en straalwerk</title>
   <meta name="description" content="Autospuitbedrijf Kuperus in Heerenveen, sinds 1985. Spuitwerk, schadeherstel, stralen en belettering voor vrachtwagens, bedrijfswagens en personenauto's.">
+  <link rel="canonical" href="https://www.autospuitbedrijfkuperus.nl/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Autospuitbedrijf Kuperus">
+  <meta property="og:title" content="Autospuitbedrijf Kuperus Heerenveen | Spuitwerk, schadeherstel en straalwerk">
+  <meta property="og:description" content="Autospuitbedrijf Kuperus in Heerenveen, sinds 1985. Spuitwerk, schadeherstel, stralen en belettering voor vrachtwagens, bedrijfswagens en personenauto's.">
+  <meta property="og:url" content="https://www.autospuitbedrijfkuperus.nl/">
+  <meta property="og:image" content="https://www.autospuitbedrijfkuperus.nl/assets/img/og-kuperus.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0b1d3a">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/open-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -43,17 +54,17 @@
   <script defer src="https://cloud.umami.is/script.js" data-website-id="57faf604-4f7a-41b5-a9cf-4f96a015b41e"></script>
 </head>
 <body>
+<a href="#inhoud" class="springlink">Naar de inhoud</a>
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="#" class="brand" aria-label="Autospuitbedrijf Kuperus, naar boven">
+    <a href="./" class="brand" aria-label="Autospuitbedrijf Kuperus, naar boven">
       <img src="assets/img/logo.png" alt="Logo Autospuitbedrijf Kuperus B.V." width="234" height="39">
     </a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
-    <label for="nav-toggle" class="nav-burger" aria-label="Menu openen of sluiten">
+    <button type="button" class="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="hoofdmenu">
       <span></span><span></span><span></span>
-    </label>
-    <nav class="site-nav" aria-label="Hoofdmenu">
+    </button>
+    <nav class="site-nav" id="hoofdmenu" aria-label="Hoofdmenu">
       <a href="#diensten">Diensten</a>
       <a href="#werk">Ons werk</a>
       <a href="#over-ons">Over ons</a>
@@ -64,28 +75,34 @@
   </div>
 </header>
 
-<main>
+<main id="inhoud">
 
   <!-- HERO -->
   <section class="hero">
-    <img class="hero-bg" src="assets/img/hero-vrachtwagen.webp" alt="Vrachtwagencabine in de spuitcabine van Kuperus" fetchpriority="high">
-    <div class="hero-overlay"></div>
-    <div class="container hero-inner">
-      <p class="kicker">Autospuitbedrijf Kuperus &middot; Heerenveen</p>
-      <h1>Spuitwerk, schadeherstel<br>en straalwerk.<br><span class="accent">E&eacute;n adres, ook voor groot materieel.</span></h1>
-      <p class="hero-sub">Van vrachtwagen, trailer en bedrijfswagen tot personenauto, machine en boot. Wij denken praktisch met u mee, houden de lijnen kort en leveren net werk.</p>
-      <div class="hero-cta">
-        <a href="tel:+31513671221" class="btn btn-accent btn-lg" data-umami-event="klik-bellen">Bel 0513 - 67 12 21</a>
-        <a href="https://wa.me/31613645195?text=Hallo%20Kuperus%2C%20ik%20heb%20een%20klus%20waar%20ik%20graag%20even%20over%20wil%20overleggen." class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.7l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a3 3 0 0 0-1 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4.1c.6.3 1.1.4 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.1-.6z"/></svg>
-          App foto's van uw klus
-        </a>
+    <div class="hero-inner container">
+      <div>
+        <p class="kicker">Autospuitbedrijf Kuperus &middot; Heerenveen</p>
+        <h1>Spuitwerk, schadeherstel en straalwerk. <span class="accent">E&eacute;n adres, ook voor groot materieel.</span></h1>
+        <p class="hero-sub">Van vrachtwagen, trailer en bedrijfswagen tot personenauto, machine en boot. App een paar foto's van uw klus, dan denken wij praktisch met u mee.</p>
+        <div class="hero-cta">
+          <a href="https://wa.me/31613645195?text=Hallo%20Kuperus%2C%20ik%20heb%20een%20klus%20waar%20ik%20graag%20even%20over%20wil%20overleggen." class="btn btn-accent btn-lg" target="_blank" rel="noopener" data-umami-event="klik-whatsapp">App foto's van uw klus</a>
+          <a href="tel:+31513671221" class="btn btn-ghost btn-lg" data-umami-event="klik-bellen">Bel 0513 - 67 12 21</a>
+        </div>
+        <a class="google-score" href="https://www.google.com/maps/search/?api=1&amp;query=Autospuitbedrijf+Kuperus+Heerenveen&amp;query_place_id=ChIJH5Q-8DJfyEcRhh_GSySMN_U" target="_blank" rel="noopener"><span class="sterren" aria-hidden="true">★★★★★</span><span>5,0 op Google uit 25 reviews (december 2026)</span></a>
       </div>
-      <ul class="hero-chips">
-        <li>Eigen straal- en spuitcabines</li>
-        <li>Team van professionals</li>
-        <li>Voor bedrijven &eacute;n particulieren</li>
-      </ul>
+      <div>
+        <figure class="schuif-blok">
+          <div class="schuif">
+            <img src="assets/img/schuif/kdv-na-klein.webp" srcset="assets/img/schuif/kdv-na-klein.webp 640w, assets/img/schuif/kdv-na.webp 1200w" sizes="(max-width: 960px) 92vw, 680px" width="640" height="533" alt="Dezelfde Volvo in de turquoise, witte en oranje huisstijl van KDV" fetchpriority="high">
+            <img class="schuif-voor" src="assets/img/schuif/kdv-voor-klein.webp" srcset="assets/img/schuif/kdv-voor-klein.webp 640w, assets/img/schuif/kdv-voor.webp 1200w" sizes="(max-width: 960px) 92vw, 680px" width="640" height="533" alt="Volvo van KDV voor het werk, geheel grijswit" fetchpriority="high">
+            <span class="schuif-label schuif-label--voor">Voor</span>
+            <span class="schuif-label schuif-label--na">Na</span>
+            <span class="schuif-lijn"></span>
+            <input type="range" min="0" max="100" value="50" aria-label="Schuif tussen voor en na: Volvo van KDV">
+          </div>
+          <figcaption>Volvo van KDV: schade verholpen en in een nieuwe huisstijl. Sleep de lijn, of <a href="#project-volvo-kdv">bekijk het project</a>.</figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -93,24 +110,20 @@
   <section class="usp">
     <div class="container usp-grid">
       <div class="usp-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13.5 5 7a2 2 0 0 1 1.9-1.4h10.2A2 2 0 0 1 19 7l2 6.5V19a1 1 0 0 1-1 1h-1a1 1 0 0 1-1-1v-1H6v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-5.5zM6.5 7.6 5.3 12h13.4l-1.2-4.4a.5.5 0 0 0-.5-.3H7a.5.5 0 0 0-.5.3zM7 16a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm10 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
-        <h3>Breed inzetbaar</h3>
-        <p>Vrachtwagens, trailers, bedrijfswagens, auto's, machines en boten. Klein herstelwerk of groot project.</p>
-      </div>
-      <div class="usp-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5.5v5.2c0 5 3.4 9.6 8 11.3 4.6-1.7 8-6.3 8-11.3V5.5L12 2zm0 2.2 6 2.6v4a10 10 0 0 1-6 9.2 10 10 0 0 1-6-9.2v-4l6-2.6zM11 14.6l-2.5-2.5 1.2-1.2 1.3 1.3 3.3-3.4 1.2 1.2-4.5 4.6z"/></svg>
-        <h3>Alles in eigen beheer</h3>
-        <p>Stralen, voorbewerken, spuiten en afwerken onder &eacute;&eacute;n dak. Dat werkt sneller en geeft grip op kwaliteit.</p>
-      </div>
-      <div class="usp-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.2c1.2.4 2.4.6 3.6.6a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.4a1 1 0 0 1 1 1c0 1.2.2 2.4.6 3.6a1 1 0 0 1-.2 1l-2.2 2.2z"/></svg>
-        <h3>Korte lijnen</h3>
-        <p>Even overleggen? U belt of appt gewoon foto's van het werk. Snel antwoord, duidelijke afspraken.</p>
-      </div>
-      <div class="usp-item">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 9.1 8.6 2 9.3l5.4 4.8L5.8 21 12 17.3 18.2 21l-1.6-6.9L22 9.3l-7.1-.7L12 2z"/></svg>
         <h3>Sinds 1985</h3>
-        <p>Ruim veertig jaar vakmanschap in Heerenveen, met een sterke naam in het noorden van Nederland.</p>
+        <p>Ruim veertig jaar vakmanschap in Heerenveen.</p>
+      </div>
+      <div class="usp-item">
+        <h3>Alles onder &eacute;&eacute;n dak</h3>
+        <p>Stralen, voorbewerken, spuiten en afwerken.</p>
+      </div>
+      <div class="usp-item">
+        <h3>Ruimte voor groot</h3>
+        <p>Eigen straalcabine en spuitcabines, ook voor trailers en tanks.</p>
+      </div>
+      <div class="usp-item">
+        <h3>Korte lijnen</h3>
+        <p>U belt of appt direct met de werkplaats.</p>
       </div>
     </div>
   </section>
@@ -120,42 +133,98 @@
     <div class="container">
       <p class="kicker">Wat wij doen</p>
       <h2>Diensten</h2>
-      <p class="section-intro">Kuperus is de praktische partner voor bedrijven en particulieren die spuitwerk, schadeherstel of straalwerk willen uitbesteden aan een vakkundige partij.</p>
+      <p class="section-intro">Voor bedrijven en particulieren die spuitwerk, schadeherstel of straalwerk willen uitbesteden aan een vakkundige partij.</p>
       <div class="cards">
-        <article class="card">
-          <h3>Schadeherstel</h3>
-          <p>Van kleine schade tot compleet herstel, voor personenauto's, bedrijfswagens en vrachtwagens. Uitdeuken, plaatwerk en lakherstel: strak opgeleverd, zo goed als nieuw.</p>
-          <a href="schadeherstel.html" class="card-link">Meer over schadeherstel &rarr;</a>
+        <article class="card card--foto">
+          <img src="assets/img/werk/t-roc-schadeherstel-4-klein.webp" srcset="assets/img/werk/t-roc-schadeherstel-4-klein.webp 640w, assets/img/werk/t-roc-schadeherstel-4.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Personenauto afgeplakt en voorbewerkt voor schadeherstel" loading="lazy">
+          <div>
+            <h3>Schadeherstel</h3>
+            <p>Van parkeerdeuk tot flinke botsschade, voor personenauto's, bedrijfswagens en vrachtwagens. Met of zonder verzekering.</p>
+            <a href="schadeherstel.html" class="card-link">Meer over schadeherstel &rarr;</a>
+          </div>
         </article>
-        <article class="card">
-          <h3>Spuitwerk</h3>
-          <p>Compleet overspuiten, deelspuitwerk of huisstijlkleuren op nieuwe wagens. Ook interieurs, meubels en keukens spuiten wij in elke gewenste kleur.</p>
-          <a href="spuitwerk.html" class="card-link">Meer over spuitwerk &rarr;</a>
+        <article class="card card--foto">
+          <img src="assets/img/sfeer/spuitcabine-klein.webp" srcset="assets/img/sfeer/spuitcabine-klein.webp 640w, assets/img/sfeer/spuitcabine.webp 1024w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="427" alt="Blauwe vrachtwagenonderdelen in de spuitcabine" loading="lazy">
+          <div>
+            <h3>Spuitwerk</h3>
+            <p>Compleet overspuiten, deelspuitwerk of huisstijlkleuren op nieuwe en gebruikte wagens.</p>
+            <a href="spuitwerk.html" class="card-link">Meer over spuitwerk &rarr;</a>
+          </div>
         </article>
-        <article class="card">
-          <h3>Stralen &amp; conserveren</h3>
-          <p>Onze ruime straalcabine biedt plaats aan de grootste projecten. Stralen, ontroesten en een conserveringssysteem in de juiste laagdiktes: de basis voor een duurzaam resultaat.</p>
-          <a href="stralen.html" class="card-link">Meer over stralen &rarr;</a>
+        <article class="card card--foto">
+          <img src="assets/img/werk/boot-straalcabine-klein.webp" srcset="assets/img/werk/boot-straalcabine-klein.webp 640w, assets/img/werk/boot-straalcabine.webp 1179w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="407" alt="Boot in de straalcabine van Kuperus" loading="lazy">
+          <div>
+            <h3>Stralen &amp; conserveren</h3>
+            <p>Roest en oude lagen eraf, een duurzame bescherming erop. In een straalcabine waar een complete boot of tank in past.</p>
+            <a href="stralen.html" class="card-link">Meer over stralen &rarr;</a>
+          </div>
         </article>
-        <article class="card">
-          <h3>Belettering &amp; signage</h3>
-          <p>Uw huisstijl op bedrijfswagens, vrachtwagens, trailers en opleggers. Ook reclameborden verzorgen wij, van ontwerp tot montage.</p>
-          <a href="belettering.html" class="card-link">Meer over belettering &rarr;</a>
+        <article class="card card--foto">
+          <img src="assets/img/werk/volvo-greydanus-elektrisch-1-klein.webp" srcset="assets/img/werk/volvo-greydanus-elektrisch-1-klein.webp 640w, assets/img/werk/volvo-greydanus-elektrisch-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Witte elektrische Volvo met belettering voor Greydanus" loading="lazy">
+          <div>
+            <h3>Belettering &amp; signage</h3>
+            <p>Spuiten en belettering in &eacute;&eacute;n traject. Voor de belettering werken we samen met ervaren reclamepartners.</p>
+            <a href="belettering.html" class="card-link">Meer over belettering &rarr;</a>
+          </div>
         </article>
-        <article class="card">
-          <h3>Airbrush &amp; maatwerk</h3>
-          <p>Specialistisch spuitwerk en airbrush voor wie net iets meer wil. Vakwerk met oog voor detail.</p>
+        <article class="card card--foto">
+          <img src="assets/img/sfeer/airbrush-klein.webp" srcset="assets/img/sfeer/airbrush-klein.webp 640w, assets/img/sfeer/airbrush.webp 1024w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="512" alt="Ontwerp wordt met de hand op een paneel gezet" loading="lazy">
+          <div>
+            <h3>Airbrush &amp; maatwerk</h3>
+            <p>Voor wie net iets meer wil: van schets tot airbrush, met de hand aangebracht.</p>
+          </div>
         </article>
-        <article class="card">
-          <h3>Verkoopklaar maken</h3>
-          <p>Voertuigen en materieel netjes maken voor verkoop of aflevering. Dealers, handelaren en transporteurs weten ons hiervoor te vinden.</p>
+        <article class="card card--foto">
+          <img src="assets/img/sfeer/ontvetten-klein.webp" srcset="assets/img/sfeer/ontvetten-klein.webp 640w, assets/img/sfeer/ontvetten.webp 1024w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="512" alt="Medewerker maakt een gespoten onderdeel schoon" loading="lazy">
+          <div>
+            <h3>Verkoopklaar maken</h3>
+            <p>Voertuigen en materieel netjes voor verkoop of aflevering, voor dealers, handelaren en transporteurs.</p>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
+  <!-- VOOR EN NA -->
+  <section class="section section-dark" id="voor-en-na">
+    <div class="container">
+      <p class="kicker">Voor en na</p>
+      <h2>Zelfde wagen, nieuw gezicht</h2>
+      <div class="paren">
+        <figure class="paar">
+          <div class="paar-fotos">
+            <div><img src="assets/img/werk/scania-s650-van-kammen-3-klein.webp" srcset="assets/img/werk/scania-s650-van-kammen-3-klein.webp 640w, assets/img/werk/scania-s650-van-kammen-3.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="480" alt="Rode Scania S650 voor het overspuiten" loading="lazy"><span class="schuif-label schuif-label--voor">Voor</span></div>
+            <div><img src="assets/img/werk/scania-s650-van-kammen-4-klein.webp" srcset="assets/img/werk/scania-s650-van-kammen-4-klein.webp 640w, assets/img/werk/scania-s650-van-kammen-4.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="640" alt="Dezelfde Scania S650 in het blauw en wit van Van Kammen Tenten" loading="lazy"><span class="schuif-label schuif-label--na">Na</span></div>
+          </div>
+          <figcaption><strong>Van Kammen Tenten</strong>Gebruikte Scania S650, van rood naar de eigen blauw-witte huisstijl.</figcaption>
+        </figure>
+        <figure class="paar">
+          <div class="paar-fotos">
+            <div><img src="assets/img/werk/scania-r520-klaas-heys-2-klein.webp" srcset="assets/img/werk/scania-r520-klaas-heys-2-klein.webp 640w, assets/img/werk/scania-r520-klaas-heys-2.webp 1049w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="854" alt="Grijze Scania R520 voor het overspuiten" loading="lazy"><span class="schuif-label schuif-label--voor">Voor</span></div>
+            <div><img src="assets/img/werk/scania-r520-klaas-heys-1-klein.webp" srcset="assets/img/werk/scania-r520-klaas-heys-1-klein.webp 640w, assets/img/werk/scania-r520-klaas-heys-1.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="480" alt="Dezelfde Scania R520 in wit en blauw" loading="lazy"><span class="schuif-label schuif-label--na">Na</span></div>
+          </div>
+          <figcaption><strong>Klaas Heys</strong>Scania R520, van sober grijs naar fris wit en blauw.</figcaption>
+        </figure>
+        <figure class="paar">
+          <div class="paar-fotos">
+            <div><img src="assets/img/werk/wubben-noord-combinatie-2-klein.webp" srcset="assets/img/werk/wubben-noord-combinatie-2-klein.webp 640w, assets/img/werk/wubben-noord-combinatie-2.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="480" alt="Rode Scania koelwagen voor het overspuiten" loading="lazy"><span class="schuif-label schuif-label--voor">Voor</span></div>
+            <div><img src="assets/img/werk/wubben-noord-combinatie-6-klein.webp" srcset="assets/img/werk/wubben-noord-combinatie-6-klein.webp 640w, assets/img/werk/wubben-noord-combinatie-6.webp 1368w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="427" alt="Dezelfde Scania in donkergroen en crème" loading="lazy"><span class="schuif-label schuif-label--na">Na</span></div>
+          </div>
+          <figcaption><strong>Wubben Noord</strong>Complete combinatie overgespoten in donkergroen en crème.</figcaption>
+        </figure>
+        <figure class="paar">
+          <div class="paar-fotos">
+            <div><img src="assets/img/werk/kipper-boonstra-dijkstra-2-klein.webp" srcset="assets/img/werk/kipper-boonstra-dijkstra-2-klein.webp 640w, assets/img/werk/kipper-boonstra-dijkstra-2.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="480" alt="Kipper met roest en versleten lak" loading="lazy"><span class="schuif-label schuif-label--voor">Voor</span></div>
+            <div><img src="assets/img/werk/kipper-boonstra-dijkstra-1-klein.webp" srcset="assets/img/werk/kipper-boonstra-dijkstra-1-klein.webp 640w, assets/img/werk/kipper-boonstra-dijkstra-1.webp 1400w" sizes="(max-width: 960px) 46vw, 280px" width="640" height="480" alt="Dezelfde kipper gestraald en gespoten in geel en rood" loading="lazy"><span class="schuif-label schuif-label--na">Na</span></div>
+          </div>
+          <figcaption><strong>Kipper Boonstra Dijkstra</strong>Gestraald, in de primer gezet en in twee kleuren gespoten.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
   <!-- DOELGROEPEN -->
-  <section class="section section-dark" id="voor-wie">
+  <section class="section" id="voor-wie">
     <div class="container">
       <p class="kicker">Voor wie</p>
       <h2>Van transport tot industrie, agrarisch en watersport</h2>
@@ -163,151 +232,218 @@
         <div class="doelgroep">
           <h3>Transport &amp; trucks</h3>
           <p>Vrachtwagens, cabines, bakwagens, laadkleppen, trailers en opleggers. Schadeherstel, huisstijl spuiten en opfrissen van oudgedienden.</p>
-          <a href="vrachtwagens.html" class="doelgroep-link">Bekijk vrachtwagens &amp; transport &rarr;</a>
+          <a href="vrachtwagens.html" class="doelgroep-link">Vrachtwagens &amp; transport &rarr;</a>
         </div>
         <div class="doelgroep">
           <h3>Automotive</h3>
           <p>Autobedrijven, dealers en handelaren: schadeherstel, deelspuitwerk en verkoopklaar maken v&oacute;&oacute;r aflevering.</p>
+          <a href="spuitwerk.html" class="doelgroep-link">Spuitwerk &rarr;</a>
         </div>
         <div class="doelgroep">
           <h3>Agrarisch &amp; industrie</h3>
-          <p>Landbouwmachines, werktuigen, machineframes, containers en constructiedelen. Stralen en conserveren voor jarenlange bescherming.</p>
+          <p>Landbouwmachines, werktuigen, tanks, containers en constructiedelen. Stralen en conserveren voor jarenlange bescherming.</p>
+          <a href="stralen.html" class="doelgroep-link">Stralen &amp; conserveren &rarr;</a>
         </div>
         <div class="doelgroep">
           <h3>Boten</h3>
-          <p>Onderwaterschepen stralen en voorbereiden voor coating of complete afwerking.</p>
+          <p>Het onderwaterschip van uw boot stralen en voorbereiden op een nieuwe grondlaag en aflak.</p>
+          <a href="stralen.html#particulier" class="doelgroep-link">Boot laten stralen &rarr;</a>
         </div>
         <div class="doelgroep">
           <h3>Particulier</h3>
-          <p>Schadeherstel, klassiekers, meubels of dat ene restauratieproject. U bent net zo welkom als de grootste transporteur.</p>
+          <p>Autoschade, een klassieker, een hekwerk of dat ene restauratieproject. U bent net zo welkom als de grootste transporteur.</p>
+          <a href="schadeherstel.html" class="doelgroep-link">Schade laten herstellen &rarr;</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ONS WERK -->
-  <section class="section" id="werk">
+  <section class="section section-grey" id="werk">
     <div class="container">
       <p class="kicker">Ons werk</p>
       <h2>Projecten uit de werkplaats</h2>
-      <p class="section-intro">Een greep uit ons recente werk: van vrachtwagens en agrarisch materieel tot boten en airbrush. Klik op een project voor meer foto's.</p>
+      <p class="section-intro">Van vrachtwagens en agrarisch materieel tot boten en airbrush. Klik op een project voor meer foto's.</p>
 
-      <div class="werk-filters" role="group" aria-label="Filter projecten op doelgroep">
-        <button type="button" class="werk-filter is-actief" data-filter="alle">Alle</button>
-        <button type="button" class="werk-filter" data-filter="Transport">Transport</button>
-        <button type="button" class="werk-filter" data-filter="Agrarisch">Agrarisch</button>
-        <button type="button" class="werk-filter" data-filter="Automotive">Automotive</button>
-        <button type="button" class="werk-filter" data-filter="Industrie">Industrie</button>
-        <button type="button" class="werk-filter" data-filter="Belettering">Belettering</button>
-        <button type="button" class="werk-filter" data-filter="Airbrush">Airbrush</button>
-        <button type="button" class="werk-filter" data-filter="Boten">Boten</button>
+      <div class="werk-filters" role="group" aria-label="Filter projecten">
+        <button type="button" class="werk-filter is-actief" data-filter="alle" aria-pressed="true">Alle</button>
+        <button type="button" class="werk-filter" data-filter="Transport" aria-pressed="false">Transport</button>
+        <button type="button" class="werk-filter" data-filter="Schadeherstel" aria-pressed="false">Schadeherstel</button>
+        <button type="button" class="werk-filter" data-filter="Agrarisch" aria-pressed="false">Agrarisch</button>
+        <button type="button" class="werk-filter" data-filter="Industrie" aria-pressed="false">Industrie</button>
+        <button type="button" class="werk-filter" data-filter="Automotive" aria-pressed="false">Automotive</button>
+        <button type="button" class="werk-filter" data-filter="Belettering" aria-pressed="false">Belettering</button>
+        <button type="button" class="werk-filter" data-filter="Airbrush" aria-pressed="false">Airbrush</button>
+        <button type="button" class="werk-filter" data-filter="Boten" aria-pressed="false">Boten</button>
       </div>
 
       <div class="werk-grid" id="werk-grid">
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Twee Scania’s in huisstijl voor Van der Wal Transport" data-tekst="Twee nieuwe Scania’s in de welbekende huisstijl gespoten. Bedankt Van der Wal Transport voor de opdracht!" data-fotos="[&quot;assets/img/werk/scanias-van-der-wal-1.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-2.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-3.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-4.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Twee Scania’s in huisstijl voor Van der Wal Transport">
-          <img src="assets/img/werk/scanias-van-der-wal-1.webp" alt="Twee Scania’s in huisstijl voor Van der Wal Transport" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Twee Scania’s in huisstijl voor Van der Wal Transport</figcaption>
+        <figure class="werk-tile" id="project-volvo-kdv" data-doelgroep="Transport Schadeherstel" data-titel="Volvo in nieuwe huisstijl voor KDV" data-tekst="Deze witte Volvo van KDV Verhuur, Grondverzet &amp; Handel kreeg een compleet nieuw jasje. De schade is verholpen samen met IJntema Schadetechniek. Ontwerp door EDB Design, stickers door Brinksma Reclamewerk." data-fotos="[&quot;assets/img/werk/volvo-kdv-1.webp&quot;, &quot;assets/img/werk/volvo-kdv-2.webp&quot;, &quot;assets/img/werk/volvo-kdv-3.webp&quot;, &quot;assets/img/werk/volvo-kdv-4.webp&quot;, &quot;assets/img/werk/volvo-kdv-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Volvo in nieuwe huisstijl voor KDV">
+          <img src="assets/img/werk/volvo-kdv-1-klein.webp" srcset="assets/img/werk/volvo-kdv-1-klein.webp 640w, assets/img/werk/volvo-kdv-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Volvo in nieuwe huisstijl voor KDV" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Volvo in nieuwe huisstijl voor KDV</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Scania S650 compleet gespoten voor Van Kammen Tenten" data-tekst="In opdracht van Van Kammen Tenten deze gebruikte Scania S650 compleet gespoten. Bedankt voor deze mooie opdracht!" data-fotos="[&quot;assets/img/werk/scania-s650-van-kammen-1.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-2.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-3.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-4.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania S650 compleet gespoten voor Van Kammen Tenten">
-          <img src="assets/img/werk/scania-s650-van-kammen-1.webp" alt="Scania S650 compleet gespoten voor Van Kammen Tenten" loading="lazy">
+        <figure class="werk-tile" id="project-volvo-greydanus-elektrisch" data-doelgroep="Transport Belettering" data-titel="Onze eerste elektrische vrachtwagen, voor Greydanus" data-tekst="Voor Greydanus Aardappelgroothandel &amp; Transport spoten we deze Volvo in bedrijfskleuren: de eerste elektrische vrachtwagen in onze werkplaats. Ontwerp door EDB Design, reclame door Brinksma Reclamewerk." data-fotos="[&quot;assets/img/werk/volvo-greydanus-elektrisch-1.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Onze eerste elektrische vrachtwagen, voor Greydanus">
+          <img src="assets/img/werk/volvo-greydanus-elektrisch-1-klein.webp" srcset="assets/img/werk/volvo-greydanus-elektrisch-1-klein.webp 640w, assets/img/werk/volvo-greydanus-elektrisch-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Onze eerste elektrische vrachtwagen, voor Greydanus" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Onze eerste elektrische vrachtwagen, voor Greydanus</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-t-roc-schadeherstel" data-doelgroep="Automotive Schadeherstel" data-titel="Deuken in twee portieren hersteld" data-tekst="Diepe deuken in twee portieren van deze Volkswagen T-Roc. Uitgedeukt, voorbewerkt en gespoten: hij staat er weer fris bij." data-fotos="[&quot;assets/img/werk/t-roc-schadeherstel-1.webp&quot;, &quot;assets/img/werk/t-roc-schadeherstel-2.webp&quot;, &quot;assets/img/werk/t-roc-schadeherstel-3.webp&quot;, &quot;assets/img/werk/t-roc-schadeherstel-4.webp&quot;, &quot;assets/img/werk/t-roc-schadeherstel-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Deuken in twee portieren hersteld">
+          <img src="assets/img/werk/t-roc-schadeherstel-1-klein.webp" srcset="assets/img/werk/t-roc-schadeherstel-1-klein.webp 640w, assets/img/werk/t-roc-schadeherstel-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Deuken in twee portieren hersteld" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Automotive</span>Deuken in twee portieren hersteld</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-s650-van-kammen" data-doelgroep="Transport" data-titel="Scania S650 compleet gespoten voor Van Kammen Tenten" data-tekst="Deze gebruikte Scania S650 is van rood naar de blauw-witte kleuren van Van Kammen Tenten gegaan." data-fotos="[&quot;assets/img/werk/scania-s650-van-kammen-4.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-3.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-2.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-1.webp&quot;, &quot;assets/img/werk/scania-s650-van-kammen-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania S650 compleet gespoten voor Van Kammen Tenten">
+          <img src="assets/img/werk/scania-s650-van-kammen-4-klein.webp" srcset="assets/img/werk/scania-s650-van-kammen-4-klein.webp 640w, assets/img/werk/scania-s650-van-kammen-4.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="640" alt="Scania S650 compleet gespoten voor Van Kammen Tenten" loading="lazy">
           <figcaption><span class="werk-tile-tag">Transport</span>Scania S650 compleet gespoten voor Van Kammen Tenten</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Scania 143 in Combex-kleuren" data-tekst="In opdracht van Noah Karst de cabine van deze Scania 143 helemaal strak gemaakt en voorzien van de bekende Combex kleuren." data-fotos="[&quot;assets/img/werk/scania-143-combex-1.webp&quot;, &quot;assets/img/werk/scania-143-combex-2.webp&quot;, &quot;assets/img/werk/scania-143-combex-3.webp&quot;, &quot;assets/img/werk/scania-143-combex-4.webp&quot;, &quot;assets/img/werk/scania-143-combex-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania 143 in Combex-kleuren">
-          <img src="assets/img/werk/scania-143-combex-1.webp" alt="Scania 143 in Combex-kleuren" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Scania 143 in Combex-kleuren</figcaption>
+        <figure class="werk-tile" id="project-mesttank-smilde" data-doelgroep="Agrarisch Industrie" data-titel="Mesttank gestraald en gespoten" data-tekst="Volledig gestraald, strak in de primer gezet en in kleur gespoten met een blanke lak als afwerking. Voor Truck en Trailer Service Smilde en Kuipers Woudsend, transport door Carrosseriebouw IJntema." data-fotos="[&quot;assets/img/werk/mesttank-smilde-1.webp&quot;, &quot;assets/img/werk/mesttank-smilde-2.webp&quot;, &quot;assets/img/werk/mesttank-smilde-3.webp&quot;, &quot;assets/img/werk/mesttank-smilde-4.webp&quot;, &quot;assets/img/werk/mesttank-smilde-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Mesttank gestraald en gespoten">
+          <img src="assets/img/werk/mesttank-smilde-1-klein.webp" srcset="assets/img/werk/mesttank-smilde-1-klein.webp 640w, assets/img/werk/mesttank-smilde-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Mesttank gestraald en gespoten" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Agrarisch</span>Mesttank gestraald en gespoten</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Agrarisch" data-titel="International 1455 voor Loonbedrijf Brak" data-tekst="Wauw wat een verschil Voor Loonbedrijf Brak mochten wij deze International 1455 opknappen. Diverse kappen zijn voorzien van nieuwe stukken plaatmateriaal. De cabine, motor en Achterberg zij helemaal hersteld en opnieuw gespoten." data-fotos="[&quot;assets/img/werk/international-1455-loonbedrijf-brak-1.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-2.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-3.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-4.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: International 1455 voor Loonbedrijf Brak">
-          <img src="assets/img/werk/international-1455-loonbedrijf-brak-1.webp" alt="International 1455 voor Loonbedrijf Brak" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Agrarisch</span>International 1455 voor Loonbedrijf Brak</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Scania R650 compleet hersteld" data-tekst="In opdracht van Douwe-roel Wagenaar deze Scania R650 in ere hersteld, diverse nieuwe onderdelen in kleuren gespoten en de complete onderlijn en bekisting opnieuw gespoten, ook de schades in de striping hersteld en de zijkanten van een verse laag blanke lak voorzien." data-fotos="[&quot;assets/img/werk/scania-r650-wagenaar-1.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-2.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-3.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-4.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania R650 compleet hersteld">
-          <img src="assets/img/werk/scania-r650-wagenaar-1.webp" alt="Scania R650 compleet hersteld" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Scania R650 compleet hersteld</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Gebruikssporen herstel Postma Transport" data-tekst="Voor Postma Transport Grijpskerk mochten wij de gebruikers sporen van deze auto herstellen. Zodat deze auto weer strak over de weg kan gaan. Deze klus in samenwerking met Carrosseriebouw IJntema BV IJntema schadetechniek mogen uitvoeren." data-fotos="[&quot;assets/img/werk/postma-transport-grijpskerk-1.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-2.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-3.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-4.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Gebruikssporen herstel Postma Transport">
-          <img src="assets/img/werk/postma-transport-grijpskerk-1.webp" alt="Gebruikssporen herstel Postma Transport" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Gebruikssporen herstel Postma Transport</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Aflevering voor KTF Harlingen" data-tekst="Op de valreep van 2025, de 2de in reeks voor KTF Harlingen mogen afleveren." data-fotos="[&quot;assets/img/werk/ktf-harlingen-1.webp&quot;, &quot;assets/img/werk/ktf-harlingen-2.webp&quot;, &quot;assets/img/werk/ktf-harlingen-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Aflevering voor KTF Harlingen">
-          <img src="assets/img/werk/ktf-harlingen-1.webp" alt="Aflevering voor KTF Harlingen" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Aflevering voor KTF Harlingen</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Boten" data-titel="Kruiser gespoten in parelmoer" data-tekst="Een niet alledaagse klus: deze kruiser hebben we mogen spuiten in de parelmoer. Al zeggen we het zelf: dit levert een prachtig effect op. Wij wensen de klant veel vaarplezier!" data-fotos="[&quot;assets/img/werk/kruiser-parelmoer-2.webp&quot;, &quot;assets/img/werk/kruiser-parelmoer-3.webp&quot;, &quot;assets/img/werk/kruiser-parelmoer-1.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Kruiser gespoten in parelmoer">
-          <img src="assets/img/werk/kruiser-parelmoer-2.webp" alt="Kruiser gespoten in parelmoer" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Boten</span>Kruiser gespoten in parelmoer</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Belettering" data-titel="Volvo met nieuwe belettering" data-tekst="Nieuwe aflevering Voor Van der Wal Transport deze nieuwe Volvo mogen spuiten In samenwerking met LVS Trucks en Bedrijfswagens Brinksma reclamewerk bedankt voor de reclame" data-fotos="[&quot;assets/img/werk/volvo-van-der-wal-belettering-1.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-2.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-3.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-4.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Volvo met nieuwe belettering">
-          <img src="assets/img/werk/volvo-van-der-wal-belettering-1.webp" alt="Volvo met nieuwe belettering" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Belettering</span>Volvo met nieuwe belettering</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Airbrush" data-titel="Airbrush op Volvo torpedo" data-tekst="In opdracht van L.A. van Roozendaal BV. Een airbrush aangebracht op de achterkant van deze Volvo torpedo. Bedankt voor de opdracht." data-fotos="[&quot;assets/img/werk/airbrush-volvo-torpedo-1.webp&quot;, &quot;assets/img/werk/airbrush-volvo-torpedo-2.webp&quot;, &quot;assets/img/werk/airbrush-volvo-torpedo-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Airbrush op Volvo torpedo">
-          <img src="assets/img/werk/airbrush-volvo-torpedo-1.webp" alt="Airbrush op Volvo torpedo" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Airbrush</span>Airbrush op Volvo torpedo</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Automotive" data-titel="Caddy upgrade voor Eric Offenga" data-tekst="In opdracht van Eric Offenga deze Caddy een upgrade gegeven. De zwarte kunststof voorbumper en achterbumper gespoten in de kleur van de auto. De grill is voorzien van hoogglans zwart en een rode bies" data-fotos="[&quot;assets/img/werk/caddy-eric-offenga-1.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-2.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-3.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-4.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Caddy upgrade voor Eric Offenga">
-          <img src="assets/img/werk/caddy-eric-offenga-1.webp" alt="Caddy upgrade voor Eric Offenga" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Automotive</span>Caddy upgrade voor Eric Offenga</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Scania R520 in bedrijfskleuren" data-tekst="Voor Klaas Heys deze Scania R520 in de bedrijfskleuren gespoten, van sober grijs naar fris wit/blauw met zwarte accenten. Bedankt voor deze opdracht!" data-fotos="[&quot;assets/img/werk/scania-r520-klaas-heys-1.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-2.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-3.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-4.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania R520 in bedrijfskleuren">
-          <img src="assets/img/werk/scania-r520-klaas-heys-1.webp" alt="Scania R520 in bedrijfskleuren" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Scania R520 in bedrijfskleuren</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Scania S590 in huisstijl voor Mark Werkhoven" data-tekst="Voor Mark Werkhoven mochten wij zijn nieuwe Scania S590 in zijn huisstijl spuiten. Bedankt voor de opdracht en veel fijne kilometers met deze dikke V8!" data-fotos="[&quot;assets/img/werk/scania-s590-mark-werkhoven-1.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-2.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-3.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-4.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania S590 in huisstijl voor Mark Werkhoven">
-          <img src="assets/img/werk/scania-s590-mark-werkhoven-1.webp" alt="Scania S590 in huisstijl voor Mark Werkhoven" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Transport</span>Scania S590 in huisstijl voor Mark Werkhoven</figcaption>
-        </figure>
-        <figure class="werk-tile" data-doelgroep="Transport" data-titel="Complete combinatie voor Wubben Noord" data-tekst="In opdracht van Wubben Noord BV deze complete combinatie overgespoten in hun prachtige kleurstelling. Een enorme klus, maar wat is het een plaatje geworden." data-fotos="[&quot;assets/img/werk/wubben-noord-combinatie-1.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-2.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-3.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-4.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Complete combinatie voor Wubben Noord">
-          <img src="assets/img/werk/wubben-noord-combinatie-1.webp" alt="Complete combinatie voor Wubben Noord" loading="lazy">
+        <figure class="werk-tile" id="project-wubben-noord-combinatie" data-doelgroep="Transport" data-titel="Complete combinatie voor Wubben Noord" data-tekst="In opdracht van Wubben Noord BV is deze complete combinatie overgespoten in hun eigen kleurstelling. Een enorme klus, met een prachtig resultaat." data-fotos="[&quot;assets/img/werk/wubben-noord-combinatie-1.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-6.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-2.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-3.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-4.webp&quot;, &quot;assets/img/werk/wubben-noord-combinatie-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Complete combinatie voor Wubben Noord">
+          <img src="assets/img/werk/wubben-noord-combinatie-1-klein.webp" srcset="assets/img/werk/wubben-noord-combinatie-1-klein.webp 640w, assets/img/werk/wubben-noord-combinatie-1.webp 1368w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="427" alt="Complete combinatie voor Wubben Noord" loading="lazy">
           <figcaption><span class="werk-tile-tag">Transport</span>Complete combinatie voor Wubben Noord</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Industrie" data-titel="Frees arm gestraald en gespoten voor Broekens BV" data-tekst="Voor Broekens BV mochten wij deze frees arm weer netjes maken. De arm is gestraald, in de primer gespoten, afgekit en in speciale coating in kleur gespoten." data-fotos="[&quot;assets/img/werk/broekens-freesarm-1.webp&quot;, &quot;assets/img/werk/broekens-freesarm-2.webp&quot;, &quot;assets/img/werk/broekens-freesarm-3.webp&quot;, &quot;assets/img/werk/broekens-freesarm-4.webp&quot;, &quot;assets/img/werk/broekens-freesarm-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Frees arm gestraald en gespoten voor Broekens BV">
-          <img src="assets/img/werk/broekens-freesarm-1.webp" alt="Frees arm gestraald en gespoten voor Broekens BV" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Industrie</span>Frees arm gestraald en gespoten voor Broekens BV</figcaption>
+        <figure class="werk-tile" id="project-international-1455-loonbedrijf-brak" data-doelgroep="Agrarisch" data-titel="International 1455 voor Loonbedrijf Brak" data-tekst="Diverse kappen kregen nieuwe stukken plaatmateriaal. De cabine, de motor en de achterkant zijn helemaal hersteld en opnieuw gespoten." data-fotos="[&quot;assets/img/werk/international-1455-loonbedrijf-brak-1.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-2.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-3.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-4.webp&quot;, &quot;assets/img/werk/international-1455-loonbedrijf-brak-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: International 1455 voor Loonbedrijf Brak">
+          <img src="assets/img/werk/international-1455-loonbedrijf-brak-1-klein.webp" srcset="assets/img/werk/international-1455-loonbedrijf-brak-1-klein.webp 640w, assets/img/werk/international-1455-loonbedrijf-brak-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="International 1455 voor Loonbedrijf Brak" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Agrarisch</span>International 1455 voor Loonbedrijf Brak</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Agrarisch" data-titel="Agrarisch spuitwerk: spatborden en motorkap" data-tekst="Ook voor agrarisch spuitwerk kunt u bij ons terecht De blauwe spatborden en motorkap zijn compleet gerepareerd. Alle scheuren zijn eruit gehaald. De groene motorkappen zijn compleet gestraald en alle gaten zijn dicht gemaakt." data-fotos="[&quot;assets/img/werk/agrarisch-spatborden-motorkap-1.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-2.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-3.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-4.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Agrarisch spuitwerk: spatborden en motorkap">
-          <img src="assets/img/werk/agrarisch-spatborden-motorkap-1.webp" alt="Agrarisch spuitwerk: spatborden en motorkap" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Agrarisch</span>Agrarisch spuitwerk: spatborden en motorkap</figcaption>
+        <figure class="werk-tile" id="project-scanias-van-der-wal" data-doelgroep="Transport" data-titel="Twee Scania&#x27;s in huisstijl voor Van der Wal Transport" data-tekst="Twee nieuwe Scania&#x27;s, gespoten in de bekende huisstijl van Van der Wal Transport." data-fotos="[&quot;assets/img/werk/scanias-van-der-wal-5.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-1.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-2.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-3.webp&quot;, &quot;assets/img/werk/scanias-van-der-wal-4.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Twee Scania&#x27;s in huisstijl voor Van der Wal Transport">
+          <img src="assets/img/werk/scanias-van-der-wal-5-klein.webp" srcset="assets/img/werk/scanias-van-der-wal-5-klein.webp 640w, assets/img/werk/scanias-van-der-wal-5.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Twee Scania&#x27;s in huisstijl voor Van der Wal Transport" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Twee Scania&#x27;s in huisstijl voor Van der Wal Transport</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Industrie" data-titel="Wals gestraald en gespoten in bedrijfskleuren" data-tekst="Deze wals kan weer ALS EEN WALS…..gaan walsen in z'n nieuwe kleurtje. De machine is gestraald en daarna compleet gespoten in bedrijfskleuren." data-fotos="[&quot;assets/img/werk/wals-stralen-spuiten-1.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-2.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-3.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-4.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Wals gestraald en gespoten in bedrijfskleuren">
-          <img src="assets/img/werk/wals-stralen-spuiten-1.webp" alt="Wals gestraald en gespoten in bedrijfskleuren" loading="lazy">
-          <figcaption><span class="werk-tile-tag">Industrie</span>Wals gestraald en gespoten in bedrijfskleuren</figcaption>
+        <figure class="werk-tile" id="project-broekens-freesarm" data-doelgroep="Industrie" data-titel="Freesarm gestraald en gespoten voor Broekens BV" data-tekst="De freesarm is gestraald, in de primer gespoten, afgekit en in een speciale coating in kleur gespoten." data-fotos="[&quot;assets/img/werk/broekens-freesarm-6.webp&quot;, &quot;assets/img/werk/broekens-freesarm-1.webp&quot;, &quot;assets/img/werk/broekens-freesarm-2.webp&quot;, &quot;assets/img/werk/broekens-freesarm-3.webp&quot;, &quot;assets/img/werk/broekens-freesarm-4.webp&quot;, &quot;assets/img/werk/broekens-freesarm-5.webp&quot;, &quot;assets/img/werk/broekens-freesarm-7.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Freesarm gestraald en gespoten voor Broekens BV">
+          <img src="assets/img/werk/broekens-freesarm-6-klein.webp" srcset="assets/img/werk/broekens-freesarm-6-klein.webp 640w, assets/img/werk/broekens-freesarm-6.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Freesarm gestraald en gespoten voor Broekens BV" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Industrie</span>Freesarm gestraald en gespoten voor Broekens BV</figcaption>
         </figure>
-        <figure class="werk-tile" data-doelgroep="Airbrush" data-titel="Ontwerp en airbrush voor ATS" data-tekst="Van schets tot airbrush: dit ontwerp is met de hand op de wagen van ATS aangebracht, met oog voor elk detail." data-fotos="[&quot;assets/img/werk/airbrush-ats-1.webp&quot;, &quot;assets/img/werk/airbrush-ats-2.webp&quot;, &quot;assets/img/werk/airbrush-ats-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Ontwerp en airbrush voor ATS">
-          <img src="assets/img/werk/airbrush-ats-1.webp" alt="Ontwerp en airbrush voor ATS" loading="lazy">
+        <figure class="werk-tile" id="project-scania-postmus" data-doelgroep="Transport Belettering" data-titel="Scania R590 voor A.J. Postmus" data-tekst="In opdracht van Transportbedrijf A.J. Postmus is deze Scania R590 compleet overgespoten." data-fotos="[&quot;assets/img/werk/scania-postmus-1.webp&quot;, &quot;assets/img/werk/scania-postmus-2.webp&quot;, &quot;assets/img/werk/scania-postmus-3.webp&quot;, &quot;assets/img/werk/scania-postmus-4.webp&quot;, &quot;assets/img/werk/scania-postmus-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania R590 voor A.J. Postmus">
+          <img src="assets/img/werk/scania-postmus-1-klein.webp" srcset="assets/img/werk/scania-postmus-1-klein.webp 640w, assets/img/werk/scania-postmus-1.webp 1368w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="427" alt="Scania R590 voor A.J. Postmus" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania R590 voor A.J. Postmus</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-r520-klaas-heys" data-doelgroep="Transport" data-titel="Scania R520 in bedrijfskleuren" data-tekst="Voor Klaas Heys ging deze Scania R520 van sober grijs naar fris wit en blauw, met zwarte accenten." data-fotos="[&quot;assets/img/werk/scania-r520-klaas-heys-1.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-2.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-3.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-4.webp&quot;, &quot;assets/img/werk/scania-r520-klaas-heys-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania R520 in bedrijfskleuren">
+          <img src="assets/img/werk/scania-r520-klaas-heys-1-klein.webp" srcset="assets/img/werk/scania-r520-klaas-heys-1-klein.webp 640w, assets/img/werk/scania-r520-klaas-heys-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Scania R520 in bedrijfskleuren" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania R520 in bedrijfskleuren</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-r650-wagenaar" data-doelgroep="Transport Schadeherstel" data-titel="Scania R650 in ere hersteld" data-tekst="In opdracht van Douwe-Roel Wagenaar. Diverse nieuwe onderdelen in kleur gespoten, de complete onderlijn en bekisting opnieuw gespoten, schades in de striping hersteld en de zijkanten voorzien van een verse laag blanke lak." data-fotos="[&quot;assets/img/werk/scania-r650-wagenaar-3.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-1.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-2.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-4.webp&quot;, &quot;assets/img/werk/scania-r650-wagenaar-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania R650 in ere hersteld">
+          <img src="assets/img/werk/scania-r650-wagenaar-3-klein.webp" srcset="assets/img/werk/scania-r650-wagenaar-3-klein.webp 640w, assets/img/werk/scania-r650-wagenaar-3.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Scania R650 in ere hersteld" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania R650 in ere hersteld</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-143-combex" data-doelgroep="Transport" data-titel="Scania 143 in Combex-kleuren" data-tekst="In opdracht van Noah Karst is de cabine van deze Scania 143 helemaal strak gemaakt en in de bekende Combex-kleuren gespoten." data-fotos="[&quot;assets/img/werk/scania-143-combex-1.webp&quot;, &quot;assets/img/werk/scania-143-combex-2.webp&quot;, &quot;assets/img/werk/scania-143-combex-3.webp&quot;, &quot;assets/img/werk/scania-143-combex-4.webp&quot;, &quot;assets/img/werk/scania-143-combex-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania 143 in Combex-kleuren">
+          <img src="assets/img/werk/scania-143-combex-1-klein.webp" srcset="assets/img/werk/scania-143-combex-1-klein.webp 640w, assets/img/werk/scania-143-combex-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Scania 143 in Combex-kleuren" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania 143 in Combex-kleuren</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-kipper-boonstra-dijkstra" data-doelgroep="Agrarisch" data-titel="Kipper gestraald en gespoten" data-tekst="Voor Loonbedrijf Boonstra Dijkstra is deze kipper gestraald, in de primer gespoten en in twee kleuren afgespoten." data-fotos="[&quot;assets/img/werk/kipper-boonstra-dijkstra-1.webp&quot;, &quot;assets/img/werk/kipper-boonstra-dijkstra-2.webp&quot;, &quot;assets/img/werk/kipper-boonstra-dijkstra-3.webp&quot;, &quot;assets/img/werk/kipper-boonstra-dijkstra-4.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Kipper gestraald en gespoten">
+          <img src="assets/img/werk/kipper-boonstra-dijkstra-1-klein.webp" srcset="assets/img/werk/kipper-boonstra-dijkstra-1-klein.webp 640w, assets/img/werk/kipper-boonstra-dijkstra-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Kipper gestraald en gespoten" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Agrarisch</span>Kipper gestraald en gespoten</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-postma-transport-grijpskerk" data-doelgroep="Transport Schadeherstel" data-titel="Gebruikssporen hersteld voor Postma Transport" data-tekst="Voor Postma Transport uit Grijpskerk zijn de gebruikssporen van deze auto hersteld, zodat hij weer strak over de weg gaat. In samenwerking met Carrosseriebouw IJntema en IJntema Schadetechniek." data-fotos="[&quot;assets/img/werk/postma-transport-grijpskerk-1.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-2.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-3.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-4.webp&quot;, &quot;assets/img/werk/postma-transport-grijpskerk-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Gebruikssporen hersteld voor Postma Transport">
+          <img src="assets/img/werk/postma-transport-grijpskerk-1-klein.webp" srcset="assets/img/werk/postma-transport-grijpskerk-1-klein.webp 640w, assets/img/werk/postma-transport-grijpskerk-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Gebruikssporen hersteld voor Postma Transport" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Gebruikssporen hersteld voor Postma Transport</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-kruiser-parelmoer" data-doelgroep="Boten" data-titel="Kruiser gespoten in parelmoer" data-tekst="Een niet alledaagse klus: deze kruiser is gespoten in parelmoer. Dat geeft een prachtig effect." data-fotos="[&quot;assets/img/werk/kruiser-parelmoer-1.webp&quot;, &quot;assets/img/werk/kruiser-parelmoer-2.webp&quot;, &quot;assets/img/werk/kruiser-parelmoer-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Kruiser gespoten in parelmoer">
+          <img src="assets/img/werk/kruiser-parelmoer-1-klein.webp" srcset="assets/img/werk/kruiser-parelmoer-1-klein.webp 590w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="590" height="443" alt="Kruiser gespoten in parelmoer" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Boten</span>Kruiser gespoten in parelmoer</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-zocon" data-doelgroep="Transport" data-titel="Scania van helemaal wit naar helemaal zwart" data-tekst="In opdracht van Zocon BV kreeg deze gebruikte Scania een nieuwe kleur: van helemaal wit naar helemaal zwart." data-fotos="[&quot;assets/img/werk/scania-zocon-1.webp&quot;, &quot;assets/img/werk/scania-zocon-2.webp&quot;, &quot;assets/img/werk/scania-zocon-3.webp&quot;, &quot;assets/img/werk/scania-zocon-4.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania van helemaal wit naar helemaal zwart">
+          <img src="assets/img/werk/scania-zocon-1-klein.webp" srcset="assets/img/werk/scania-zocon-1-klein.webp 640w, assets/img/werk/scania-zocon-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="427" alt="Scania van helemaal wit naar helemaal zwart" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania van helemaal wit naar helemaal zwart</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-daf-steenge-tenten" data-doelgroep="Transport" data-titel="DAF voor Steenge Tenten" data-tekst="Voor Steenge Tenten is deze DAF van lichtblauw naar rood gegaan." data-fotos="[&quot;assets/img/werk/daf-steenge-tenten-1.webp&quot;, &quot;assets/img/werk/daf-steenge-tenten-2.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: DAF voor Steenge Tenten">
+          <img src="assets/img/werk/daf-steenge-tenten-1-klein.webp" srcset="assets/img/werk/daf-steenge-tenten-1-klein.webp 640w, assets/img/werk/daf-steenge-tenten-1.webp 1050w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="853" alt="DAF voor Steenge Tenten" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>DAF voor Steenge Tenten</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-airbrush-volvo-torpedo" data-doelgroep="Airbrush" data-titel="Airbrush op Volvo torpedo" data-tekst="In opdracht van L.A. van Roozendaal BV is een airbrush aangebracht op de achterkant van deze Volvo torpedo." data-fotos="[&quot;assets/img/werk/airbrush-volvo-torpedo-1.webp&quot;, &quot;assets/img/werk/airbrush-volvo-torpedo-2.webp&quot;, &quot;assets/img/werk/airbrush-volvo-torpedo-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Airbrush op Volvo torpedo">
+          <img src="assets/img/werk/airbrush-volvo-torpedo-1-klein.webp" srcset="assets/img/werk/airbrush-volvo-torpedo-1-klein.webp 640w, assets/img/werk/airbrush-volvo-torpedo-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="426" alt="Airbrush op Volvo torpedo" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Airbrush</span>Airbrush op Volvo torpedo</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-airbrush-ats" data-doelgroep="Airbrush" data-titel="Ontwerp en airbrush voor ATS" data-tekst="Van schets tot airbrush: dit ontwerp is met de hand aangebracht, met oog voor elk detail." data-fotos="[&quot;assets/img/werk/airbrush-ats-3.webp&quot;, &quot;assets/img/werk/airbrush-ats-1.webp&quot;, &quot;assets/img/werk/airbrush-ats-2.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Ontwerp en airbrush voor ATS">
+          <img src="assets/img/werk/airbrush-ats-3-klein.webp" srcset="assets/img/werk/airbrush-ats-3-klein.webp 640w, assets/img/werk/airbrush-ats-3.webp 1024w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="512" alt="Ontwerp en airbrush voor ATS" loading="lazy">
           <figcaption><span class="werk-tile-tag">Airbrush</span>Ontwerp en airbrush voor ATS</figcaption>
         </figure>
+        <figure class="werk-tile" id="project-wals-stralen-spuiten" data-doelgroep="Industrie" data-titel="Wals gestraald en gespoten in bedrijfskleuren" data-tekst="Deze machine is gestraald en daarna compleet gespoten in bedrijfskleuren." data-fotos="[&quot;assets/img/werk/wals-stralen-spuiten-1.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-2.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-3.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-4.webp&quot;, &quot;assets/img/werk/wals-stralen-spuiten-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Wals gestraald en gespoten in bedrijfskleuren">
+          <img src="assets/img/werk/wals-stralen-spuiten-1-klein.webp" srcset="assets/img/werk/wals-stralen-spuiten-1-klein.webp 640w, assets/img/werk/wals-stralen-spuiten-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Wals gestraald en gespoten in bedrijfskleuren" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Industrie</span>Wals gestraald en gespoten in bedrijfskleuren</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-volvo-van-der-wal-belettering" data-doelgroep="Belettering Transport" data-titel="Volvo met nieuwe belettering" data-tekst="Voor Van der Wal Transport is deze nieuwe Volvo gespoten, in samenwerking met LVS Trucks en Bedrijfswagens. De reclame is verzorgd door Brinksma Reclamewerk." data-fotos="[&quot;assets/img/werk/volvo-van-der-wal-belettering-1.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-2.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-3.webp&quot;, &quot;assets/img/werk/volvo-van-der-wal-belettering-4.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Volvo met nieuwe belettering">
+          <img src="assets/img/werk/volvo-van-der-wal-belettering-1-klein.webp" srcset="assets/img/werk/volvo-van-der-wal-belettering-1-klein.webp 640w, assets/img/werk/volvo-van-der-wal-belettering-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Volvo met nieuwe belettering" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Belettering</span>Volvo met nieuwe belettering</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-schotpoort" data-doelgroep="Transport Belettering" data-titel="Scania in de huisstijl van Schotpoort" data-tekst="Een nieuwe Scania, gespoten in de blauw-witte huisstijl van Schotpoort." data-fotos="[&quot;assets/img/werk/scania-schotpoort-1.webp&quot;, &quot;assets/img/werk/scania-schotpoort-2.webp&quot;, &quot;assets/img/werk/scania-schotpoort-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania in de huisstijl van Schotpoort">
+          <img src="assets/img/werk/scania-schotpoort-1-klein.webp" srcset="assets/img/werk/scania-schotpoort-1-klein.webp 640w, assets/img/werk/scania-schotpoort-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Scania in de huisstijl van Schotpoort" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania in de huisstijl van Schotpoort</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-scania-s590-mark-werkhoven" data-doelgroep="Transport" data-titel="Scania S590 in huisstijl voor Mark Werkhoven" data-tekst="Voor Mark Werkhoven is zijn nieuwe Scania S590 V8 in zijn eigen huisstijl gespoten." data-fotos="[&quot;assets/img/werk/scania-s590-mark-werkhoven-1.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-2.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-3.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-4.webp&quot;, &quot;assets/img/werk/scania-s590-mark-werkhoven-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Scania S590 in huisstijl voor Mark Werkhoven">
+          <img src="assets/img/werk/scania-s590-mark-werkhoven-1-klein.webp" srcset="assets/img/werk/scania-s590-mark-werkhoven-1-klein.webp 640w, assets/img/werk/scania-s590-mark-werkhoven-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="640" alt="Scania S590 in huisstijl voor Mark Werkhoven" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Scania S590 in huisstijl voor Mark Werkhoven</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-agrarisch-spatborden-motorkap" data-doelgroep="Agrarisch" data-titel="Spatborden en motorkappen" data-tekst="De blauwe spatborden en motorkap zijn compleet gerepareerd, alle scheuren zijn eruit gehaald. De groene motorkappen zijn gestraald en alle gaten zijn dichtgemaakt." data-fotos="[&quot;assets/img/werk/agrarisch-spatborden-motorkap-2.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-1.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-3.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-4.webp&quot;, &quot;assets/img/werk/agrarisch-spatborden-motorkap-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Spatborden en motorkappen">
+          <img src="assets/img/werk/agrarisch-spatborden-motorkap-2-klein.webp" srcset="assets/img/werk/agrarisch-spatborden-motorkap-2-klein.webp 640w, assets/img/werk/agrarisch-spatborden-motorkap-2.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Spatborden en motorkappen" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Agrarisch</span>Spatborden en motorkappen</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-caddy-eric-offenga" data-doelgroep="Automotive" data-titel="Caddy upgrade voor Eric Offenga" data-tekst="De zwarte kunststof voorbumper en achterbumper zijn gespoten in de kleur van de auto. De grille is hoogglans zwart met een rode bies." data-fotos="[&quot;assets/img/werk/caddy-eric-offenga-1.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-2.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-3.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-4.webp&quot;, &quot;assets/img/werk/caddy-eric-offenga-5.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Caddy upgrade voor Eric Offenga">
+          <img src="assets/img/werk/caddy-eric-offenga-1-klein.webp" srcset="assets/img/werk/caddy-eric-offenga-1-klein.webp 640w, assets/img/werk/caddy-eric-offenga-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Caddy upgrade voor Eric Offenga" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Automotive</span>Caddy upgrade voor Eric Offenga</figcaption>
+        </figure>
+        <figure class="werk-tile" id="project-ktf-harlingen" data-doelgroep="Transport" data-titel="Tweede in de reeks voor KTF Harlingen" data-tekst="Eind 2025 afgeleverd: de tweede wagen in de reeks voor KTF Harlingen." data-fotos="[&quot;assets/img/werk/ktf-harlingen-1.webp&quot;, &quot;assets/img/werk/ktf-harlingen-2.webp&quot;, &quot;assets/img/werk/ktf-harlingen-3.webp&quot;]" tabindex="0" role="button" aria-label="Bekijk project: Tweede in de reeks voor KTF Harlingen">
+          <img src="assets/img/werk/ktf-harlingen-1-klein.webp" srcset="assets/img/werk/ktf-harlingen-1-klein.webp 640w, assets/img/werk/ktf-harlingen-1.webp 1400w" sizes="(max-width: 640px) 92vw, (max-width: 960px) 46vw, 370px" width="640" height="480" alt="Tweede in de reeks voor KTF Harlingen" loading="lazy">
+          <figcaption><span class="werk-tile-tag">Transport</span>Tweede in de reeks voor KTF Harlingen</figcaption>
+        </figure>
       </div>
+      <button type="button" class="btn btn-outline werk-meer" id="werk-meer" hidden>Toon alle 27 projecten</button>
 
-      <p class="note">Bekijk meer op onze <a href="https://www.facebook.com/p/Kuperus-autospuitbedrijf-100054216531328/" target="_blank" rel="noopener">Facebook</a>-pagina, waar we regelmatig nieuwe projecten delen.</p>
+      <p class="note">Nieuwe projecten delen we regelmatig op <a href="https://www.facebook.com/p/Kuperus-autospuitbedrijf-100054216531328/" target="_blank" rel="noopener">Facebook</a>.</p>
     </div>
   </section>
 
   <!-- LIGHTBOX voor "Ons werk" -->
-  <div class="werk-lightbox" id="werk-lightbox" hidden>
-    <div class="werk-lightbox-backdrop" data-close="1"></div>
-    <div class="werk-lightbox-inner" role="dialog" aria-modal="true" aria-label="Projectfoto's">
+  <dialog class="werk-lightbox" id="werk-lightbox" aria-labelledby="werk-lightbox-titel">
+    <div class="werk-lightbox-inner">
       <button type="button" class="werk-lightbox-close" data-close="1" aria-label="Sluiten">&times;</button>
       <button type="button" class="werk-lightbox-nav werk-lightbox-prev" aria-label="Vorige foto">&larr;</button>
       <figure>
-        <img id="werk-lightbox-img" src="" alt="">
+        <img id="werk-lightbox-img" alt="">
         <figcaption>
           <strong id="werk-lightbox-titel"></strong>
           <span id="werk-lightbox-tekst"></span>
-          <span class="werk-lightbox-teller" id="werk-lightbox-teller"></span>
+          <span class="werk-lightbox-teller" id="werk-lightbox-teller" aria-live="polite"></span>
         </figcaption>
       </figure>
       <button type="button" class="werk-lightbox-nav werk-lightbox-next" aria-label="Volgende foto">&rarr;</button>
     </div>
-  </div>
+  </dialog>
+
+  <!-- REVIEWS -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <p class="kicker">Wat klanten zeggen</p>
+      <h2>5,0 op Google</h2>
+      <div class="reviews">
+        <figure class="review">
+          <span class="sterren" role="img" aria-label="5 van 5 sterren">★★★★★</span>
+          <blockquote>Snel een offerte ontvangen en telefonisch goed bereikbaar en vriendelijk te woord gestaan. Vorige week is onze camper gerepareerd. Er zat een vervelende schade bij de achterdeur. Alles is keurig hersteld conform afspraak en offerte ondanks wat meerwerk.</blockquote>
+          <figcaption><strong>Menno V.</strong>, november 2026 via Google</figcaption>
+        </figure>
+        <figure class="review">
+          <span class="sterren" role="img" aria-label="5 van 5 sterren">★★★★★</span>
+          <blockquote>Mooi bedrijf, aardig personeel. Ik ben zeer tevreden over de geleverde diensten (stralen en spuiten van diverse onderdelen). Goede prijs/kwaliteit. Een aanrader.</blockquote>
+          <figcaption><strong>Erik M.</strong>, januari 2022 via Google</figcaption>
+        </figure>
+        <figure class="review">
+          <span class="sterren" role="img" aria-label="5 van 5 sterren">★★★★★</span>
+          <blockquote>Vriendelijk, snel mail contact en ook voor een klein particulier klusje doen ze niet moeilijk. Zeer tevreden.</blockquote>
+          <figcaption><strong>Henk K.</strong>, juni 2021 via Google</figcaption>
+        </figure>
+      </div>
+      <p class="note">Gemiddeld 5,0 uit 25 reviews, stand december 2026. <a href="https://www.google.com/maps/search/?api=1&amp;query=Autospuitbedrijf+Kuperus+Heerenveen&amp;query_place_id=ChIJH5Q-8DJfyEcRhh_GSySMN_U" target="_blank" rel="noopener">Bekijk alle reviews op Google</a>.</p>
+    </div>
+  </section>
 
   <!-- OVER ONS -->
   <section class="section section-grey" id="over-ons">
     <div class="container over-ons">
       <div class="over-foto-blok">
-        <img src="assets/img/over-ons-1.webp" alt="Medewerker van Autospuitbedrijf Kuperus aan de balie van het mengcentrum" loading="lazy">
-        <img src="assets/img/over-ons-2.webp" alt="Medewerker van Autospuitbedrijf Kuperus bij de bedrijfsbus" loading="lazy">
-        <img src="assets/img/over-ons-3.webp" alt="Medewerker aan het schuren met adembescherming" loading="lazy">
-        <img src="assets/img/over-ons-4.webp" alt="Medewerker werkt met de hand een gespoten paneel na" loading="lazy">
+        <img src="assets/img/sfeer/pand-klein.webp" srcset="assets/img/sfeer/pand-klein.webp 640w, assets/img/sfeer/pand.webp 1024w" sizes="(max-width: 960px) 46vw, 270px" width="640" height="427" alt="Het pand van Autospuitbedrijf Kuperus aan de Windas in Heerenveen" loading="lazy">
+        <img src="assets/img/sfeer/afmontage-klein.webp" srcset="assets/img/sfeer/afmontage-klein.webp 640w, assets/img/sfeer/afmontage.webp 1024w" sizes="(max-width: 960px) 46vw, 270px" width="640" height="512" alt="Medewerker monteert onderdelen aan een vrachtwagencabine" loading="lazy">
+        <img src="assets/img/sfeer/schuren-cabine-klein.webp" srcset="assets/img/sfeer/schuren-cabine-klein.webp 640w, assets/img/sfeer/schuren-cabine.webp 1024w" sizes="(max-width: 960px) 46vw, 270px" width="640" height="427" alt="Medewerker bereidt een cabine voor op het spuiten" loading="lazy">
+        <img src="assets/img/sfeer/werkplaats-klein.webp" srcset="assets/img/sfeer/werkplaats-klein.webp 640w, assets/img/sfeer/werkplaats.webp 1024w" sizes="(max-width: 960px) 46vw, 270px" width="640" height="512" alt="Medewerker aan het werk in de werkplaats" loading="lazy">
       </div>
       <div class="over-tekst">
         <p class="kicker">Over ons</p>
@@ -315,11 +451,11 @@
         <p>Autospuitbedrijf Kuperus is in 1985 opgericht door Anno Kuperus en heeft sindsdien een sterke naam opgebouwd in het noorden van Nederland. Sinds 2026 bouwt een nieuwe generatie eigenaren samen met het vertrouwde team verder aan de toekomst.</p>
         <p>Wij werken met korte lijnen, vaste gezichten en oog voor kwaliteit. Onze klanten weten wat ze aan ons hebben: betrouwbaar werk, duidelijke afspraken en een goed eindresultaat.</p>
         <ul class="kernwaarden">
-          <li><strong>Vakmanschap</strong> &ndash; kwaliteit, specialisme en blijven leren</li>
-          <li><strong>Betrouwbaarheid</strong> &ndash; afspraak is afspraak</li>
-          <li><strong>Verbondenheid</strong> &ndash; aandacht voor collega's en klanten</li>
-          <li><strong>Meedenkend &amp; klantgericht</strong> &ndash; oplossingen boven problemen</li>
-          <li><strong>No-nonsense</strong> &ndash; duidelijk, praktisch en eerlijk</li>
+          <li><strong>Vakmanschap</strong>: kwaliteit, specialisme en blijven leren</li>
+          <li><strong>Betrouwbaarheid</strong>: afspraak is afspraak</li>
+          <li><strong>Verbondenheid</strong>: aandacht voor collega's en klanten</li>
+          <li><strong>Meedenkend &amp; klantgericht</strong>: oplossingen boven problemen</li>
+          <li><strong>No-nonsense</strong>: duidelijk, praktisch en eerlijk</li>
         </ul>
       </div>
     </div>
@@ -332,10 +468,10 @@
         <div>
           <p class="kicker">Werken bij Kuperus</p>
           <h2>Wij zoeken een autospuiter</h2>
-          <p>Vakwerk leveren in een hecht team, met afwisselend werk: van personenauto tot vrachtwagen en groot materieel. Interesse of eerst eens koffie drinken? Bel of mail ons gerust.</p>
+          <p>Vakwerk leveren in een hecht team, met afwisselend werk: van personenauto tot vrachtwagen en groot materieel. Ook als leerling ben je welkom. Eerst eens koffie drinken? Dat kan altijd.</p>
         </div>
         <div class="vacature-cta">
-          <a href="mailto:info@autospuitbedrijfkuperus.nl?subject=Sollicitatie%20autospuiter" class="btn btn-accent btn-lg" data-umami-event="klik-mailen">Solliciteer direct</a>
+          <a href="werken-bij.html" class="btn btn-accent btn-lg">Bekijk de vacature</a>
           <a href="tel:+31513671221" class="btn btn-outline btn-lg" data-umami-event="klik-bellen">Bel voor een kop koffie</a>
         </div>
       </div>
@@ -351,7 +487,7 @@
         <p>Bel gerust, of stuur foto's van het werk via WhatsApp. Dan denken wij praktisch met u mee en ontvangt u snel een duidelijke offerte.</p>
         <div class="contact-knoppen">
           <a href="tel:+31513671221" class="btn btn-accent btn-lg" data-umami-event="klik-bellen">Bel 0513 - 67 12 21</a>
-          <a href="https://wa.me/31613645195?text=Hallo%20Kuperus%2C%20ik%20heb%20een%20klus%20waar%20ik%20graag%20even%20over%20wil%20overleggen." class="btn btn-ghost btn-lg" target="_blank" rel="noopener">WhatsApp: 06 13 64 51 95</a>
+          <a href="https://wa.me/31613645195?text=Hallo%20Kuperus%2C%20ik%20heb%20een%20klus%20waar%20ik%20graag%20even%20over%20wil%20overleggen." class="btn btn-ghost btn-lg" target="_blank" rel="noopener" data-umami-event="klik-whatsapp">WhatsApp: 06 13 64 51 95</a>
         </div>
       </div>
       <div class="contact-info">
@@ -372,9 +508,14 @@
 
 </main>
 
+<div class="belbalk">
+  <a href="tel:+31513671221" class="btn btn-accent" data-umami-event="klik-bellen">Bel ons</a>
+  <a href="https://wa.me/31613645195?text=Hallo%20Kuperus%2C%20ik%20heb%20een%20klus%20waar%20ik%20graag%20even%20over%20wil%20overleggen." class="btn btn-app" target="_blank" rel="noopener" data-umami-event="klik-whatsapp">App een foto</a>
+</div>
+
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>&copy; 2026 Autospuitbedrijf Kuperus B.V. &middot; Windas 1, 8441 RC Heerenveen</p>
+    <p>&copy; Autospuitbedrijf Kuperus B.V. &middot; Windas 1, 8441 RC Heerenveen</p>
     <nav aria-label="Voettekst">
       <a href="#diensten">Diensten</a>
       <a href="#werk">Ons werk</a>

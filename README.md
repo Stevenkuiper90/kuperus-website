@@ -4,21 +4,22 @@ Nieuwe website voor [Autospuitbedrijf Kuperus B.V.](https://www.autospuitbedrijf
 
 ## Status
 
-Preview-fase, huisstijl definitief: **variant A** (donkerblauw met geel accent, kleuren uit het logo). Pagina's hebben een `noindex`-meta tot de livegang. Sommige foto's zijn nog plaatshouders tot de contentshoot (verwacht medio september 2026).
+Live op https://www.autospuitbedrijfkuperus.nl. Alles op `main` staat binnen enkele minuten online, dus werk op een branch en voeg pas samen na akkoord.
 
 ## Opzet
 
-- Pure HTML/CSS, geen build-stap, geen framework
-- `css/style.css` bevat het volledige ontwerp
-- Beeldmateriaal in `assets/img/` (webp, geoptimaliseerd)
-- Pagina's: `index.html`, `schadeherstel.html`, `vrachtwagens.html`, `stralen.html`, `voorwaarden.html`
+- Pure HTML, CSS en JavaScript, geen build-stap, geen framework.
+- `css/style.css`: het volledige ontwerp. `assets/js/nav.js`: menu en voor/na-schuif. `assets/js/werk.js`: projectfilter en fotoviewer.
+- Foto's in `assets/img/`: elke foto heeft een groot formaat (`naam.webp`, max 1400 px) en een klein formaat (`naam-klein.webp`, 640 px).
 
-## Checklist livegang
+## Nieuw project toevoegen
 
-1. ~~Variant-keuze definitief maken~~ - klaar, variant A (14-09-2026)
-2. ~~Variantschakelaar en variant B verwijderen~~ - klaar (14-09-2026)
-3. DNS-gegevens naar SkarWeb (beheert DNS voor autospuitbedrijfkuperus.nl) - zie `projecten/kuperus-website/PLAN.md` in Mainframe voor de exacte records
-4. **Pas als de DNS-wijziging bevestigd/doorgevoerd is**: `CNAME`-bestand toevoegen met `www.autospuitbedrijfkuperus.nl` en gelijktijdig pushen - LET OP: GitHub Pages redirect de `*.github.io`-preview-URL automatisch naar het custom domain zodra het CNAME-bestand er staat, dus dit breekt de huidige previewlink totdat de DNS ook echt wijst naar GitHub. Daarom bewust nog niet toegevoegd.
-5. `noindex`-meta verwijderen uit alle pagina's
-6. sitemap.xml/robots.txt controleren (staan er al, zie root), Google Search Console koppelen
-7. 301-redirects vanaf de oude URL-structuur (zie SEO-STRATEGIE.md in Mainframe)
+1. Zet de foto's als `assets/img/werk/<project>-1.webp` en `<project>-1-klein.webp`, enzovoort.
+2. Kopieer een `<figure class="werk-tile">` in `index.html` en pas `id`, titel, tekst, groepen en foto's aan. De eerste negen tegels zijn direct zichtbaar.
+3. Pas het aantal aan in de knop "Toon alle ... projecten".
+
+Een link naar `index.html#project-<project>` opent dat project direct.
+
+## Nieuwe pagina toevoegen
+
+Neem een bestaande dienstpagina als basis, zet hem in `sitemap.xml` en draai `node scripts/add-umami.js <website-id>`.

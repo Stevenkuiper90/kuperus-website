@@ -1,82 +1,127 @@
 (function () {
   "use strict";
 
-  var grid = document.getElementById("werk-grid");
-  var filters = document.querySelectorAll(".werk-filter");
-  var lightbox = document.getElementById("werk-lightbox");
-  if (!grid || !lightbox) return;
+  var AANTAL = 9; // zoveel projecten direct zichtbaar bij "Alle"
 
-  var tiles = grid.querySelectorAll(".werk-tile");
+  var grid = document.getElementById("werk-grid");
+  var lightbox = document.getElementById("werk-lightbox");
+  if (!grid || !lightbox || !lightbox.showModal) return;
+
+  var filters = document.querySelectorAll(".werk-filter");
+  var meer = document.getElementById("werk-meer");
+  var tiles = Array.prototype.slice.call(grid.querySelectorAll(".werk-tile"));
   var imgEl = document.getElementById("werk-lightbox-img");
   var titelEl = document.getElementById("werk-lightbox-titel");
   var tekstEl = document.getElementById("werk-lightbox-tekst");
   var tellerEl = document.getElementById("werk-lightbox-teller");
-  var prevBtn = lightbox.querySelector(".werk-lightbox-prev");
-  var nextBtn = lightbox.querySelector(".werk-lightbox-next");
+  var vorige = lightbox.querySelector(".werk-lightbox-prev");
+  var volgende = lightbox.querySelector(".werk-lightbox-next");
 
-  var huidigeFotos = [];
-  var huidigeIndex = 0;
+  var fotos = [];
+  var index = 0;
+  var keuze = "alle";
+  var allesOpen = false;
+
+  function toonTegels() {
+    var n = 0;
+    tiles.forEach(function (tile) {
+      var past = keuze === "alle" || tile.dataset.doelgroep.split(" ").indexOf(keuze) !== -1;
+      if (past) n++;
+      var teVeel = keuze === "alle" && !allesOpen && n > AANTAL;
+      tile.classList.toggle("is-verborgen", !past || teVeel);
+    });
+    meer.hidden = keuze !== "alle" || allesOpen || tiles.length <= AANTAL;
+  }
 
   filters.forEach(function (btn) {
     btn.addEventListener("click", function () {
-      filters.forEach(function (b) { b.classList.remove("is-actief"); });
-      btn.classList.add("is-actief");
-      var keuze = btn.dataset.filter;
-      tiles.forEach(function (tile) {
-        var toon = keuze === "alle" || tile.dataset.doelgroep === keuze;
-        tile.classList.toggle("is-verborgen", !toon);
+      keuze = btn.dataset.filter;
+      filters.forEach(function (b) {
+        b.classList.toggle("is-actief", b === btn);
+        b.setAttribute("aria-pressed", String(b === btn));
       });
+      grid.scrollLeft = 0;
+      toonTegels();
     });
   });
 
+  meer.addEventListener("click", function () {
+    allesOpen = true;
+    toonTegels();
+    tiles[AANTAL].focus();
+  });
+
   function toonFoto() {
-    imgEl.src = huidigeFotos[huidigeIndex];
-    tellerEl.textContent = (huidigeIndex + 1) + " / " + huidigeFotos.length;
+    imgEl.src = fotos[index];
+    imgEl.alt = titelEl.textContent + ", foto " + (index + 1) + " van " + fotos.length;
+    tellerEl.textContent = (index + 1) + " / " + fotos.length;
+    if (fotos.length > 1) new Image().src = fotos[(index + 1) % fotos.length];
   }
 
-  function openLightbox(tile) {
-    huidigeFotos = JSON.parse(tile.dataset.fotos);
-    huidigeIndex = 0;
+  function stap(n) {
+    index = (index + n + fotos.length) % fotos.length;
+    toonFoto();
+  }
+
+  function open(tile) {
+    fotos = JSON.parse(tile.dataset.fotos);
+    index = 0;
     titelEl.textContent = tile.dataset.titel;
     tekstEl.textContent = tile.dataset.tekst;
+    vorige.hidden = volgende.hidden = fotos.length < 2;
     toonFoto();
-    lightbox.hidden = false;
+    lightbox.showModal();
     document.body.style.overflow = "hidden";
   }
 
-  function sluitLightbox() {
-    lightbox.hidden = true;
+  lightbox.addEventListener("close", function () {
     document.body.style.overflow = "";
-  }
+    imgEl.removeAttribute("src");
+  });
 
   tiles.forEach(function (tile) {
-    tile.addEventListener("click", function () { openLightbox(tile); });
+    tile.addEventListener("click", function () { open(tile); });
     tile.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") {
         e.preventDefault();
-        openLightbox(tile);
+        open(tile);
       }
     });
   });
 
-  lightbox.querySelectorAll("[data-close]").forEach(function (el) {
-    el.addEventListener("click", sluitLightbox);
+  lightbox.addEventListener("click", function (e) {
+    if (e.target === lightbox || e.target.closest("[data-close]")) lightbox.close();
+  });
+  vorige.addEventListener("click", function () { stap(-1); });
+  volgende.addEventListener("click", function () { stap(1); });
+  lightbox.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowLeft") stap(-1);
+    if (e.key === "ArrowRight") stap(1);
   });
 
-  prevBtn.addEventListener("click", function () {
-    huidigeIndex = (huidigeIndex - 1 + huidigeFotos.length) % huidigeFotos.length;
-    toonFoto();
+  // Vegen op telefoon
+  var startX = null;
+  imgEl.addEventListener("touchstart", function (e) {
+    startX = e.touches.length === 1 ? e.touches[0].clientX : null;
+  }, { passive: true });
+  imgEl.addEventListener("touchend", function (e) {
+    if (startX === null) return;
+    var dx = e.changedTouches[0].clientX - startX;
+    if (Math.abs(dx) > 45 && fotos.length > 1) stap(dx < 0 ? 1 : -1);
+    startX = null;
   });
 
-  nextBtn.addEventListener("click", function () {
-    huidigeIndex = (huidigeIndex + 1) % huidigeFotos.length;
-    toonFoto();
-  });
+  // Link vanaf een andere pagina naar een project, bijvoorbeeld index.html#project-volvo-kdv
+  function vanafLink() {
+    var doel = location.hash.indexOf("#project-") === 0 && document.getElementById(location.hash.slice(1));
+    if (doel && !lightbox.open) {
+      doel.classList.remove("is-verborgen");
+      doel.scrollIntoView();
+      open(doel);
+    }
+  }
 
-  document.addEventListener("keydown", function (e) {
-    if (lightbox.hidden) return;
-    if (e.key === "Escape") sluitLightbox();
-    if (e.key === "ArrowLeft") prevBtn.click();
-    if (e.key === "ArrowRight") nextBtn.click();
-  });
+  toonTegels();
+  vanafLink();
+  window.addEventListener("hashchange", vanafLink);
 })();

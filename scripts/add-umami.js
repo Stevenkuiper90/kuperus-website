@@ -1,5 +1,5 @@
 // Zet de Umami-teller (cookievrij) in alle echte HTML-pagina's en markeert klikken op
-// bellen en mailen als events. Veilig om opnieuw te draaien (idempotent).
+// bellen, mailen en WhatsApp als events. Veilig om opnieuw te draaien (idempotent).
 // Gebruik: node scripts/add-umami.js <website-id>
 const fs = require('fs');
 const path = require('path');
@@ -32,9 +32,9 @@ for (const file of htmlFiles(ROOT)) {
   if (!html.includes('cloud.umami.is/script.js')) {
     html = html.replace('</head>', SCRIPT_TAG + '</head>');
   }
-  html = html.replace(/<a ([^>]*href="(tel|mailto):[^"]*"[^>]*)>/g, (m, attrs, kind) => {
+  html = html.replace(/<a ([^>]*href="(tel:|mailto:|https:\/\/wa\.me\/)[^"]*"[^>]*)>/g, (m, attrs, kind) => {
     if (attrs.includes('data-umami-event')) return m;
-    const event = kind === 'tel' ? 'klik-bellen' : 'klik-mailen';
+    const event = { 'tel:': 'klik-bellen', 'mailto:': 'klik-mailen' }[kind] || 'klik-whatsapp';
     return `<a ${attrs} data-umami-event="${event}">`;
   });
 
